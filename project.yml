@@ -1,0 +1,40 @@
+name: Gebaerden
+options:
+  bundleIdPrefix: de.nilsschaudig
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: 5FNM9BMG46
+    CODE_SIGN_STYLE: Automatic
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Gebaerden:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+      - path: Resources/signs.json
+      - path: Resources/Assets.xcassets
+      - path: Resources/Signs
+        type: folder
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Gebärden
+        CFBundleDevelopmentRegion: de
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+        NSMicrophoneUsageDescription: "Das Mikrofon hört mit, damit Gesprochenes sofort als Gebärdenvideo erscheint."
+        NSSpeechRecognitionUsageDescription: "Die Spracherkennung wandelt Gesprochenes in Wörter um, auf dem iPhone selbst, sofern es das unterstützt."
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.nilsschaudig.gebaerden
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
