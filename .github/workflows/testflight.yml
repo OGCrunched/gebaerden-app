@@ -10,6 +10,10 @@ concurrency:
   group: testflight
   cancel-in-progress: true
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   testflight:
     runs-on: macos-26
