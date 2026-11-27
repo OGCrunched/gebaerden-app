@@ -18,6 +18,8 @@ targets:
       - path: Sources
       - path: Resources/signs.json
       - path: Resources/Assets.xcassets
+      - path: Resources/PrivacyInfo.xcprivacy
+        buildPhase: resources
       - path: Resources/Signs
         type: folder
     info:
